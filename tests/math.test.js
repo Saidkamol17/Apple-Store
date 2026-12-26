@@ -6,7 +6,7 @@ function add(a, b) {
 }
 
 test('adds two numbers correctly', () => {
-  assert.equal(add(2, 2), 5); // Intentional failure for CI demonstration
+  assert.equal(add(2, 2), 4);
 });
 
 test('handles zero', () => {
